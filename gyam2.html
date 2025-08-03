@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GYM Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      .navbar-nav .nav-link {
+        text-transform: capitalize;
+        font-size: 18px;
+        padding: 8px 16px;
+      }
+
+      .navbar-nav .nav-link:hover {
+        text-decoration: underline;
+      }
+
+      .form-control {
+        width: 550px;
+      }
+
+      .navbar-brand img {
+        height: 60px;
+        border-radius: 10px;
+      }
+      .text{
+       padding-top: 10px;
+    color: blue;
+    text-shadow: 0 10px 10px red;
+        
+      }
+      h1{
+        color: aqua;
+        text-shadow: 0 10px 10px;
+        padding-top: 50px;
+        
+      }
+      .btn{
+      margin-bottom: 400px;
+      padding-top: 25px;
+      width: 20%;
+      text-align: center;
+      padding-bottom: 25px;
+
+      }
+
+    </style>
+  </head>
+  <body>
+
+   <!-- Navbar Start -->
+<nav class="navbar navbar-expand-md navbar-light bg-light px-4 flex items-baseline ">
+  <a class="navbar-brand" href="#">
+    <img src="logo.jpg" alt="GYM Logo">
+  </a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarNav  ">
+   <form class="d-flex ms-auto me-4">
+  <div class="input-group">
+    <input class="form-control" type="search" placeholder="Search here" aria-label="Search">
+    <span class="input-group-text"><i class="fas fa-search"></i></span>
+  </div>
+</form>
+
+    <ul class="navbar-nav">
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Home</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Ram</a></li>
+          <li><a class="dropdown-item" href="#">Ram</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="#">About</a>
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Services</a>
+        <ul class="dropdown-menu">
+         
+          <li><a class="dropdown-item" href="servces.html">see this</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="#">Contact Us</a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="gallery.html">Gallery</a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="#">Trainers</a>
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="" data-bs-toggle="dropdown">
+          Login <i class="fa-solid fa-user-clock"></i>
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="login.html">login</a></li>
+          <li><a class="dropdown-item" href="regisitation.html">Registration</a></li>
+          
+        </ul>
+      </li>
+    </ul>
+  </div>
+</nav>
+<!-- Navbar End -->
+
+    <!-- Carousel Start -->
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="pexels-leonardho-1552242.jpg" class="d-block w-100" alt="Gym Image 1" height="750px">
+           <div class="carousel-caption d-none d-md-block">
+       <h1>Transform Your Body</h1>
+       <h3 class="text">Join FitZone and discover the strongest version of yourself</h3>
+       <button type="button" class="btn btn-primary">Start Your Journey</button>
+<button type="button" class="btn btn-secondary">Watch now</button>
+      </div>
+        </div>
+        <div class="carousel-item">
+          <img src="pexels-pixabay-414029.jpg" class="d-block w-100" alt="Gym Image 2  image-f" height="750px">
+           <div class="carousel-caption d-none d-md-block">
+       <h1>Transform Your Body</h1>
+       <h3 class="text">Join FitZone and discover the strongest version of yourself</h3>
+       <button type="button" class="btn btn-primary">Start Your Journey</button>
+<button type="button" class="btn btn-secondary">Watch now</button>
+      </div>
+        </div>
+        <div class="carousel-item">
+          <img src="pexels-willpicturethis-1954524.jpg" class="d-block w-100" alt="Gym Image 3" height="750px">
+           <div class="carousel-caption d-none d-md-block">
+     <h1>Transform Your Body</h1>
+       <h3 class="text">Join FitZone and discover the strongest version of yourself</h3>
+       <button type="button" class="btn btn-primary">Start Your Journey</button>
+<button type="button" class="btn btn-secondary">Watch-now</button>
+      </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+<!-- body section-->
+ <div class="container-fluid">
+    <div class="row">
+        <div class="col-md-12 bg-dark">
+            <h1 style="text-align: center; color: red;">Why Choose <span style="color: fuchsia;">FitZone?</span></h1>
+            <p style="text-align: center; font-size: 25px; color: white;">We're more than just a gym - we're your fitness family</p>
+
+            <div class="card-group">
+  <div class="card">
+    <div class="traner">🏋️</div>
+    <div class="card-body">
+      <h2>Modern Equipment</h2>
+      <p class="card-text">State-of-the-art fitness equipment from leading brands worldwide</p>
+      <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+      <button class="btn1">see you</button>
+    </div>
+  </div>
+  <div class="card">
+   <div class="traner">👨‍💼</div>
+    <div class="card-body">
+     <h2 id="abc">Expert Trainert</h2>
+      <p class="card-text">Certified personal trainers to guide you every step of the way</p>
+      <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+      <button class="btn1">see you</button>
+    </div>
+  </div>
+  <div class="card">
+  <div class="traner">⏰</div>
+    <div class="card-body">
+     <h2>24/7 Access</h2>
+      <p class="card-text">Work out on your schedule with round-the-clock gym access</p>
+      <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+      <button class="btn1">see you</button>
+    </div>
+  </div>
+</div>
+        </div>
+    </div>
+
+
+    <!--our serveces-->
+
+
+    <div class="row">
+        <div class="col-sm bg-dark">
+            <h1>Our <span style="color: lawngreen;">Services</span></h1>
+            <p style="font-size: 30px; color: aqua;">Everything you need for your fitness journey</p>
+            
+            
+<div class="card-group">
+  <div class="card">
+   <div class="serveces">💪</div>
+    <div class="card-body">
+     <h3>Strength Training</h3>
+      <p>Build muscle and increase strength with our comprehensive weight training programs</p>
+      <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+    </div>
+  </div>
+  <div class="card">
+  <div class="serveces"> 🏃</div>
+    <div class="card-body">
+   <h3>Cardio Workouts</h3>
+     <p>Improve cardiovascular health with our variety of cardio equipment and classes</p>
+      <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+    </div>
+  </div>
+   <div class="card">
+<div class="serveces"> 🧘</div>
+    <div class="card-body">
+      <h3>Yoga & Pilates</h3>
+    <p>Enhance flexibility and mindfulness with our yoga and pilates sessions</p>
+      <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+    </div>
+  </div>
+  <div class="card">
+   <div class="serveces"> 🥗</div>
+    <div class="card-body">
+      <h3>Nutrition Guidance</h3>
+     <p>Get personalized meal plans and nutrition advice from our experts</p>
+      <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+    </div>
+  </div>
+</div>
+
+
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md bg-dark">
+            <h1>Choose Your <span style="color: brown;">Plan</span></h1>
+            <p style="font-size: 25px; color: darkorange;">Flexible membership options to fit your lifestyle</p>
+
+
+            <!--cards-->
+            <div class="card-group">
+  <div class="card " style="background-color: darkorange;">
+   <h2 style="text-align: left;">basics</h2>
+   <h4>$500 <sub>/month</sub></h4>
+   <ul>
+    <li>gyam</li>
+    <li>Basics Equiment</li>
+    <li>Locker facliity</li>
+   </ul>
+   <button style="width: 50%; padding: 10px; margin-left: 25%; background-color: blueviolet; font-size: 25px; margin-top: 50px; "> Choose Plan</button>
+    <div class="card-body">
+     
+      <p class="card-text"><small class="text-body-secondary">Last updated 2 mins ago</small></p>
+    </div>
+  </div>
+  <div class="card bg-danger">
+    <h2><span>Premium
+</span></h2>
+<h4>$1000 <sub>/month</sub></h4>
+   <ul>
+    <li>All Basic Features</li>
+    <li>Personal trainer</li>
+    <li>Group classes</li>
+     <li>Nutrition Plan</li>
+   </ul>
+   <button style="padding: 10px;
+   width: 40%; margin-left: 30%; background-color: darkgoldenrod; font-size: 25px;">Choose Plan</button>
+
+
+
+    <div class="card-body">
+      
+      <p class="card-text"><small class="text-body-secondary">Last updated 8 mins ago</small></p>
+    </div>
+  </div>
+  <div class="card" style="background-color: chartreuse;">
+ <h2>Eliteo</h2>
+
+ <h4>$1000 <sub>/month</sub></h4>
+   <ul>
+    <li>All Premium Features</li>
+    <li>24X7 Access</li>
+    <li> Spa & Sauna</li>
+     <li>Nutrition Plan</li>
+       <li>Guest Passes</li>
+
+   </ul>
+   <button style="padding: 10px;
+   width: 40%;; background-color: darkgoldenrod; font-size: 25px; margin-left: 35%;">Choose Plan</button>
+    <div class="card-body">
+    
+      <p class="card-text"><small class="text-body-secondary">Last updated 4 mins ago</small></p>
+    </div>
+  </div>
+</div>
+        </div>
+    </div>
+    <!--body  futter-->
+
+   <div class="container-fluid bg-info m-0 p-0">
+  <div class="row">
+    <h1>Get In <span style="color: darkorange;">Touch</span></h1>
+    <p class="add">Ready to start your fitness journey? Contact us today!</p>
+    <div class="col">
+     <h2 class="add">Visit Our Gym</h2><br>
+     <p class="add"> <i class="fa-solid fa-location-crosshairs"></i> 123 Fitness Street, Gym City, GC 12345</p><br>
+     <p class="add"> <i class="fa-solid fa-phone"></i> +91 98765 43210</p> <br>
+     <p class="add"> <i class="fa-solid fa-envelope"></i> info@fitzonegym.com</p> <br>
+     <p class="add">  <i class="fa-solid fa-clock"></i>Mon-Sun: 5:00 AM - 11:00 PM</p>
+    </div>
+    <div class="col  ">
+     <div class="container">
+      <div class="row">
+        <div class="col-sm">
+
+<form action="../desktop.ini" class="form">
+ <label for=" Yourname"> Yourname:</label>
+  <input type="text" name="Yourname" ><br>
+  <label for="emil">email:</label>
+  <input type="email" name="email"><br>
+  <label for="address"> address:</label>
+  <textarea name="address" id="address">helo</textarea><br>
+  <button class="btn-fm">send massage</button>
+</form>
+
+
+
+
+
+        </div>
+      </div>
+     </div>
+    </div>
+    
+  </div>
+</div>
+ </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js">
+      
+    </script>
+  </body>
+</html>
